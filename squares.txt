@@ -1,4 +1,4 @@
-# The squares of squares.pdf as plain text (state of 3 December 2026).
+# The squares of squares_check.html as plain text (state of 3 December 2026).
 # One block per square: a line 'square <id> <n>', then n rows of n numbers separated by blanks.
 # Squares 4 and 8 are real numbers rounded to 30 decimals; all others are integers.
 # Lines beginning with # are comments.
