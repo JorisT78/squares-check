@@ -1,0 +1,43 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-09T23:15:27.704901Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-09T23:15:25.740921Z",
+      "mimetype": null,
+      "name": "squares.ipynb",
+      "path": "squares.ipynb",
+      "size": 21682,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-09T23:15:27.705901Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-09T23:15:25.740921Z",
+      "mimetype": "text/plain",
+      "name": "squares.txt",
+      "path": "squares.txt",
+      "size": 4075,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-09T23:15:27.703900Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-09T23:15:27.705901Z",
+  "mimetype": null,
+  "name": "",
+  "path": "",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}
